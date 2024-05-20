@@ -63,24 +63,31 @@ The Drakkar is specifically designed for cold water environments. It has 54 slot
 
 ## 6. Crafting
 Sail:
+
 ![](https://i.imgur.com/Tsc64Lk.png)
 
 Cannon:
+
 ![](https://i.imgur.com/WmbTriI.png)
 
 Cannon Ball:
+
 ![](https://i.imgur.com/8HbdFK6.png)
 
 Cog:
+
 ![](https://i.imgur.com/m8yFnWV.png)
 
 Brigg:
+
 ![](https://i.imgur.com/vbCF3ze.png)
 
 Galley:
+
 ![](https://i.imgur.com/LM0VF0x.png)
 
 Drakkar:
+
 ![](https://i.imgur.com/EkCyM1W.png)
 
 ## 7. Configuration
