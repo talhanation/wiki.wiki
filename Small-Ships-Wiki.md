@@ -8,7 +8,7 @@ To get contact to the active development join our [discord](https://discord.gg/N
 
 ## 2. General Features
 
-### 2.1. Ship performance
+### 2.1 Ship performance
 In terms of ship performance, cold-water ships will be 10% faster in cold water biomes but 10% slower in warm water biomes. Conversely, warm-water ships will be 10% faster in warm water biomes but 10% slower in cold water biomes. It's important to note that the speed of the ships will also be affected by the number of cannons on board, reducing speed by 2.5% per cannon. Additionally, cargo on board can decrease the ship's speed by up to 10%.
  
 ### 2.2 Sail coloring
