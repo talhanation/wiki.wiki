@@ -18,3 +18,15 @@ Level 5: Captain, Commander, Scout, Governor
 Level 7: Assassin, Spy, Rouge
 
 ## Companion Update Part 1
+This part of the update will add the button to promote the recruits. The Promote screen will list all possible companions. 
+
+### The Messenger
+At Level 3, any recruit unit can be upgraded to the Messenger profession, which allows the owner to deliver items and messages to other players. Once they have delivered the message or item, they will return back to their owner.
+The Messneger has his own screen that can be opened. Where the receiving player needs to be typed in. The Message also needs to be entered on an text box below.
+Also a item from the players inventory can be placed to a slot that is linked to the messengers default inventory. 
+
+If the target player and a message was entered the button „Send Messenger“ will be activated. 
+Upon pressing the Messenger will move towards the target player and after a certain range to the owner player he will teleport close to the target players location. 
+The target player will receive a notification about the arrival of this messenger. The messenger will move towards the target player. If the target player is in range of 10 blocks the messenger will play a horn and notify the target player that he has a message from his owner and when given a item he will say that he has a gift. The target player will see the messenger with the effect and can now interact with him. 
+Afterwards he will announce that he will leave and 
+During the whole process the messenger (and its horse) will be immune to any harm. 
