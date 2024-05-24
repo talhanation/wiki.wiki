@@ -29,3 +29,13 @@ If the target player and a message was entered the button „Send Messenger“ w
 Upon pressing the Messenger will move towards the target player and after some time teleport close to the target players location. 
 The target player will receive a notification about the arrival of this messenger. The messenger will move towards the target player. The messenger will play a horn and notify the target player that he has a message from his owner and when given a item he will say that he has a gift. The target player will see the messenger with the effect and can now interact with him. In an similar gui, the message from the owner will display, the target player can also answer the message and obtain the item. If the screen is closed the he will announce that he will leave and move away to random position and teleport back to the owner players position. If a answer was typed in the messenger will say that the target player has answered. 
 During the whole process the messenger (and its horse) will be immune to any harm. 
+
+### The Commander
+At level 5, any recruit can be promoted to commander companion. 
+The commander can patrol waypoints that are added using a special screen. The coordinates of the companion will be shown on 3 text boxes that can be edited. Using the „Add“ button the shown position will be saved as a waypoint. Using the start/stop buttons the patrolling can be controlled. Any enemy contact will be communicated to the owner. The commander can command recruits assigned to him. The assigned recruits will also take part of the patrolling. On case of enemy contact the commander will order the recruits to form a line towards the enemy. The commander will decide if he needs to retreat / charge or advance against its enemies, respecting its current aggro state. 
+If the commanders upkeep chest is near the first waypoint, he will order his assigned recruits to upkeep also in this chest. 
+
+### The Captain
+This companion is only available if smallships with version b1.3 is installed.
+The Captain profession can navigate through the sea with small ships and has naval battle AI. It is similar to the Patrol Leader profession.
+ 
