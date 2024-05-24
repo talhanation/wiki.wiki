@@ -27,6 +27,5 @@ Also a item from the players inventory can be placed to a slot that is linked to
 
 If the target player and a message was entered the button „Send Messenger“ will be activated. 
 Upon pressing the Messenger will move towards the target player and after a certain range to the owner player he will teleport close to the target players location. 
-The target player will receive a notification about the arrival of this messenger. The messenger will move towards the target player. If the target player is in range of 10 blocks the messenger will play a horn and notify the target player that he has a message from his owner and when given a item he will say that he has a gift. The target player will see the messenger with the effect and can now interact with him. 
-Afterwards he will announce that he will leave and 
+The target player will receive a notification about the arrival of this messenger. The messenger will move towards the target player. If the target player is in range of 10 blocks the messenger will play a horn and notify the target player that he has a message from his owner and when given a item he will say that he has a gift. The target player will see the messenger with the effect and can now interact with him. In an similar gui, the target player can answer the message. If the screen is closed the he will announce that he will leave and move away to random position and teleport back to the owner players position. 
 During the whole process the messenger (and its horse) will be immune to any harm. 
