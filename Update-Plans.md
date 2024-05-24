@@ -8,4 +8,4 @@ Level 3: Messenger, Siege Engineer
 Level 5: Captain, Commander, Scout, Governor
 Level 7: Assassin, Spy, Rouge
 
-##Companion Update Part 1
+## Companion Update Part 1
