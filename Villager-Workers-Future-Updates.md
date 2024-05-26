@@ -1,4 +1,4 @@
-# Future Updates
+# Contents
 - [Courier Update](https://github.com/talhanation/wiki/wiki/Villager-Workers-Future-Updates#courier-update)
 - [Chef Update](https://github.com/talhanation/wiki/wiki/Villager-Workers-Future-Updates#chef-update)
 - [Smith Update](https://github.com/talhanation/wiki/wiki/Villager-Workers-Future-Updates#smith-update)
