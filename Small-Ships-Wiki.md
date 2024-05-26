@@ -1,7 +1,5 @@
 Welcome to the Small Ships wiki!
 
-This wiki is for all mods from talhanation. There are additional information for modpackdevelopers and content creators. 
-
 ## 1. General Information
 Small Ships can be downloaded form either curseforge or modrinth (recommended). 
 To get contact to the active development join our [discord](https://discord.gg/NG8vuDekTT). 
