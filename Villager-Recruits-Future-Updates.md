@@ -1,12 +1,12 @@
-# Future Updates
-- Companion Part 1
-- Companion Part 2
-- Formation Update
-- Diplomacy Update
-- Mercenaries Update
-- Bandits Update
-- Prisoners Update
-- Companion Part 3
+# Contents
+- [Companion Part 1](https://github.com/talhanation/wiki/wiki/Villager-Recruits-Future-Updates#companion-update-part-1)
+- [Companion Part 2](https://github.com/talhanation/wiki/wiki/Villager-Recruits-Future-Updates#companion-update-part-2)
+- [Formation Update](https://github.com/talhanation/wiki/wiki/Villager-Recruits-Future-Updates#formation-update)
+- [Diplomacy Update](https://github.com/talhanation/wiki/wiki/Villager-Recruits-Future-Updates#diplomacy-update)
+- [Mercenaries Update](https://github.com/talhanation/wiki/wiki/Villager-Recruits-Future-Updates#mercenaries-update)
+- [Bandits Update](https://github.com/talhanation/wiki/wiki/Villager-Recruits-Future-Updates#bandits-update)
+- [Prisoners Update](https://github.com/talhanation/wiki/wiki/Villager-Recruits-Future-Updates#prisoners-update)
+- [Companion Part 3](https://github.com/talhanation/wiki/wiki/Villager-Recruits-Future-Updates#companion-update-part-3)
 
 # Companion Update 
 This update will introduce the possibility to promote leveled recruits to companions.
