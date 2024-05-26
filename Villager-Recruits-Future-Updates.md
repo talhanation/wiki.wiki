@@ -3,10 +3,11 @@
 - [Companion Part 2](https://github.com/talhanation/wiki/wiki/Villager-Recruits-Future-Updates#companion-update-part-2)
 - [Formation Update](https://github.com/talhanation/wiki/wiki/Villager-Recruits-Future-Updates#formation-update)
 - [Diplomacy Update](https://github.com/talhanation/wiki/wiki/Villager-Recruits-Future-Updates#diplomacy-update)
+- [Companion Part 3](https://github.com/talhanation/wiki/wiki/Villager-Recruits-Future-Updates#companion-update-part-3)
 - [Mercenaries Update](https://github.com/talhanation/wiki/wiki/Villager-Recruits-Future-Updates#mercenaries-update)
 - [Bandits Update](https://github.com/talhanation/wiki/wiki/Villager-Recruits-Future-Updates#bandits-update)
 - [Prisoners Update](https://github.com/talhanation/wiki/wiki/Villager-Recruits-Future-Updates#prisoners-update)
-- [Companion Part 3](https://github.com/talhanation/wiki/wiki/Villager-Recruits-Future-Updates#companion-update-part-3)
+- [Companion Part 4](https://github.com/talhanation/wiki/wiki/Villager-Recruits-Future-Updates#companion-update-part-4)
 
 # Companion Update 
 This update will introduce the possibility to promote leveled recruits to companions.
@@ -38,4 +39,22 @@ If the commanders upkeep chest is near the first waypoint, he will order his ass
 ### The Captain
 This companion is only available if smallships with version b1.3 is installed.
 The Captain profession can navigate through the sea with small ships and has naval battle AI. It is similar to the Patrol Leader profession.
- 
+
+## Companion Update Part 2
+### Siege Engineer
+### Governer
+
+## Companion Update Part 3
+### Spy
+### Assassin
+
+## Companion Update Part 4
+### Rogue
+### Torture Inforamtions
+
+
+# Formation Update 
+# Diplomacy Update 
+# Mercenaries Update 
+# Bandits Update 
+# Prisoners Update 
