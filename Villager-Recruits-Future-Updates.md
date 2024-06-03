@@ -23,12 +23,10 @@ This part of the update will add the button to promote the recruits. The Promote
 
 ### The Messenger
 At Level 3, any recruit unit can be upgraded to the Messenger profession, which allows the owner to deliver items and messages to other players. Once they have delivered the message or item, they will return back to their owner.
-The Messneger has his own screen that can be opened. Where the receiving player needs to be typed in. The Message also needs to be entered on an text box below.
-Also a item from the players inventory can be placed to a slot that is linked to the messengers default inventory. 
+The Messneger has his own screen that can be opened. Where the receiving player needs to be typed in. The Message also needs to be entered on an text box below. 
 
-If the target player and a message was entered the button „Send Messenger“ will be activated. 
-Upon pressing the Messenger will move towards the target player and after some time teleport close to the target players location. 
-The target player will receive a notification about the arrival of this messenger. The messenger will move towards the target player. The messenger will play a horn and notify the target player that he has a message from his owner and when given a item he will say that he has a gift. The target player will see the messenger with the effect and can now interact with him. In an similar gui, the message from the owner will display, the target player can also answer the message and obtain the item. If the screen is closed the he will announce that he will leave and move away to random position and teleport back to the owner players position. If a answer was typed in the messenger will say that the target player has answered. 
+Upon pressing the „Send Messenger“ button, the Messenger will teleport to a close location of the target player. 
+The target player will receive a notification about the arrival of this messenger and play a horn. The messenger will move towards the target player. The messenger will notify the target player that he has a message from his owner and when given a item he will say that he has a gift. The target player will see the messenger with the effect and can now interact with him. In an similar gui, the message from the owner will display. After pressing "done" the item will be dropped by the messenger. If the screen is closed the messenger will announce that he will leave, after some minutes he will teleport back to the owner players position. 
 During the whole process the messenger (and its horse) will be immune to any harm. 
 
 ### The Commander
@@ -38,7 +36,7 @@ If the commanders upkeep chest is near the first waypoint, he will order his ass
 
 ### The Captain
 This companion is only available if smallships with version b1.3 is installed.
-The Captain profession can navigate through the sea with small ships and has naval battle AI. It is similar to the Patrol Leader profession.
+The Captain profession can navigate through the sea with small ships and has naval battle AI. It is similar to the Commander profession. At the first waypoint the captain will try to uppkeep his crew and will resupply any cannon balls and repair his ship if needed.
 
 ## Companion Update Part 2
 ### Siege Engineer
