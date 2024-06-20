@@ -1,7 +1,7 @@
 Welcome to the Small Ships wiki!
 
 ## 1. General Information
-Small Ships can be downloaded form either curseforge or modrinth (recommended). 
+Small Ships can be downloaded form either curseforge or modrinth (recommended). Download ![_Here_](https://modrinth.com/mod/small-ships/versions)
 To get contact to the active development join our [discord](https://discord.gg/NG8vuDekTT). 
 
 ## 2. General Features
