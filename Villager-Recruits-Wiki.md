@@ -63,6 +63,7 @@ The following commands can be excecuted using the command screen.
 Villager Workers: Hire Villagers and let them do the work for you!
 
 
+
 [![smallships-icon](https://github.com/talhanation/wiki/assets/10392726/1c579ef7-61a9-404a-bd37-99be59930b5b)](https://modrinth.com/mod/small-ships)
 
 Small Ships: Explore the oceans in your sailable ships!
