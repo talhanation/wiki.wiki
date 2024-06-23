@@ -3,10 +3,11 @@ Welcome to the Villager Recuits wiki!
 This wiki is for the villager recruits mods from talhanation. There are additional information for modpack-developers and content creators. 
 
 ## 1. Contents
-### []()
+
 ## 2. General Information
 Villager Recruits can be downloaded from either curseforge or modrinth (recommended). 
 Here is the recommended link: [Villager Recruits](https://modrinth.com/mod/villager-recruits/versions)
+
 To get contact to the active development join our [discord](https://discord.gg/NG8vuDekTT). 
 
 ## 2. Features
@@ -30,7 +31,7 @@ Villager Recruits is an exciting Minecraft modification that allows you to hire 
 
 
 ## 3. Command Screen
-[Imgur](https://i.imgur.com/NbcabHd.png)
+![](https://i.imgur.com/NbcabHd.png)
 
 The following commands can be excecuted using the command screen.
 "Move" - Recruit will move to the position you are looking at.
