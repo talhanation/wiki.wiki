@@ -32,10 +32,10 @@ Villager Recruits is an exciting Minecraft modification that allows you to hire 
 - **Mod Compatibility**: Works seamlessly with Smallships-Mod, Epic-Knights-Mod, and Corpse-Mod.
 - **Highly Configurable**: Customize almost every aspect to fit your gameplay style.
 
+## 3. Recruits Inventory
 
-
-## 3. Command Screen
-![](https://i.imgur.com/NbcabHd.png)
+## 4. Command Screen
+![](https://imgur.com/KVHX00X)
 
 The following commands can be excecuted using the command screen.
 - "Move" - Recruit will move to the position you are looking at.
@@ -49,8 +49,8 @@ The following commands can be excecuted using the command screen.
 - "Raid" - Recruits attack all living entities.
 - "Clear targets" - Forgets and stops attacking the current target.
 - "Upkeep" - Recruits will restock their food from the mob or chest you are looking at.
-- "Hail of arrows" - Bowman will continuously shoot at the position you are looking at.
-- "Guard this" - Recruit will guard and protect the mob you are looking at.
+- "Hail of arrows" - Ranged Units will continuously shoot at the position you are looking at.
+- "Protect this" - Recruit will guard and protect the mob you are looking at.
 - "Shields" - Recruits equipped with shields will raise/lower their shields with your command.
 - "Team" - Opens the team menu
 
