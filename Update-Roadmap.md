@@ -6,7 +6,10 @@
 	Companion Feature (Messenger, Captain, Commander)
 	
 - Recruits: Companion Part 2: 
-	Siege Engineer and Governor
+	Siege Engineer and Scout
+
+- Recruits: Companion Part 3: 
+	Governer and (tbd)
 	
 - Recruits: Formation Update:  
 	Formations
@@ -18,7 +21,7 @@
 	Team edit
 	Diplomacy screen
 	
-- Recruits: Companion Part 3: 
+- Recruits: Companion Part 4: 
 	Assassin and Spy
 	
 - Recruits: Mercinaries Update: 
@@ -28,11 +31,13 @@
 - Recruits: Bandits Update: 
 	Adds Bandit camps and bandit leader to hire (reputation system), 
 	Raiding recruits will flame up blocks with flint and steel
+
 - Recruits: Prisoners Update: 
 	unconciuos feature with interaction, 
 	surrender command, 
 	infomrations that can be obtained(torture)
-- Recruits: Companion Part 3: 
+
+- Recruits: Companion Part 5: 
 	Rogue
 
 ## Workers Update Content:
@@ -45,10 +50,12 @@
 - Workers: Leveling Update
  
 - Smallships(Release): Dockyard Update -> crafting block like siege weapons mod, crashing ships, owner system, passengers dont sit
-- Smallships: The battle Update part 1 -> sunk ship models, cannons angles and better control.
-- Smallships: Caravel Update
-- Smallships: Asian Junk Update
-- Smallships: Dhow Update
+- Smallships: The battle Update part 1 -> sunk ship models, cannons on ground and better cannon control.
+- Smallships: Caravel and Dhow Update
+- Smallships Addon: Asian Expansion (Japanease Bune and Chinaese Junk, 1 transporter)
+- Smallships Addon: Viking Expansion (War Drakkar, trading longship, transport longship)
+- Smallships Addon: European Expansion (Bark, shooner)
+- Smallships Addon: Muslim Expansion (Ottoman galley/dhow, transporter)
 - Smallships: The battle Update part 2 -> cannonball types (grape, chain, smoke), copper hull, cotton sail, golden gannons, fine grain
 - Smallships: War galley Update 
 - Smallships: The Pirates Update -> Pirate Pillagers
