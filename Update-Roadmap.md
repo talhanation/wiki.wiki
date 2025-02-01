@@ -71,15 +71,15 @@
 - Recruits: Companion Part 1 
 - Recruits: Formation Update
 
-- Recruits: Diplomacy Update  <--current begin of November
-- Smallships: The battle Update part 1 -> end of November
-- Recruits: Companion Part 2 -> December
-- Workers: Courier Update -> December
-
 ## 2025
-- Smallships(Release): Dockyard Update -> January
-- Workers: Chef Update
+- Recruits: Diplomacy Update -> January
+- Smallships(Release): Dockyard Update -> February
+- Recruits: Companion Part 2 -> Februaray
+- Workers: Courier Update -> March
+
+- Workers: Chef Update 
 - Workers: Smith Update
+
 - Recruits: Companion Part 3 
 
 - Workers: Builders Update
