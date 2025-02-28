@@ -75,8 +75,8 @@
 - Recruits: Diplomacy Update -> January
 - Smallships(Release): Dockyard Update -> February
 - Recruits: Companion Part 2 -> Februaray
-- Workers: Courier Update -> March
-
+- Workers: Integreation into Recruits -> March
+- Workers: Courier Update
 - Workers: Chef Update 
 - Workers: Smith Update
 
