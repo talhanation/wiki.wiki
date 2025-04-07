@@ -73,9 +73,10 @@
 
 ## 2025
 - Recruits: Diplomacy Update -> January
-- Smallships(Release): Dockyard Update -> February
-- Recruits: Companion Part 2 -> Februaray
-- Workers: Integreation into Recruits -> March
+- Smallships(Release): Dockyard Update -> May
+- Recruits: Companion Part 2 -> April
+- Workers: Integreation into Recruits -> May
+- Siege Weapons Mod Alpha Realease -> April
 - Workers: Courier Update
 - Workers: Chef Update 
 - Workers: Smith Update
