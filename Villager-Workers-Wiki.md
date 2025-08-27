@@ -3,7 +3,7 @@
 # Villager Workers
 *Hireable workers to automate your village!*
 
-This mod adds **hireable workers with emeralds**, inventories, chest depositing, village spawning, and more.  
+This mod adds **hireable villager workers** for mining, farming, and breeding animals, inventories, the abilitiy to depositing into chests, and many more features.
 **Traveling Merchants** can follow waypoints, ride horses or boats, and interact with the Small Ships mod.  
 Configure everything to fit your gameplay – more features are coming soon!
 
@@ -22,15 +22,13 @@ Want to play together with your friends? Check out **DatHost** for the best perf
 [![DatHost](https://github.com/user-attachments/assets/d6ec0353-37bd-4f09-a427-694da9f8c500)](https://dathost.net/minecraft-server-hosting?ref=talhanation)
 
 ---
-
 ## Features
 
-### General Worker Features
-- Hire workers with **emeralds**.
+### General Workers Features
+- Hire villager workers with **emeralds**.
 - Workers have **inventories** and can deposit items in chests.
-- **Village spawning** for unemployed villagers.
-- Fully **configurable behaviors**.
-- **More features coming soon!**
+- Change to player like models if needed.
+- Fully **configurable settings**.
 
 ### Traveling Merchants Update
 - Merchants travel to predefined waypoints.
@@ -157,15 +155,27 @@ Join the community on [**Discord**](https://discord.gg/example) for support, bug
 
 ## My Other Mods
 
-### [![Siege Weapons Icon](https://github.com/user-attachments/assets/d6ec0353-37bd-4f09-a427-694da9f8c500)](https://modrinth.com/mod/siege-weapons)
-[**Siege Weapons**](https://modrinth.com/mod/siege-weapons):  
-Build and command **catapults, ballistae, and siege engines**!
+### [![recruits-icon](https://github.com/user-attachments/assets/20dc335a-fdcd-4075-a317-4047c040a020)](https://modrinth.com/mod/villager-recruits)
+[**Villager Recruits**](https://modrinth.com/mod/villager-recruits):  
+Command your own **Villager Army** into war! Now with **Diplomacy and Factions**!
 
 ---
 
-### [![Small Ships Icon](https://github.com/talhanation/wiki/assets/10392726/1c579ef7-61a9-404a-bd37-99be59930b5b)](https://modrinth.com/mod/small-ships)
+### [![workers-icon](https://github.com/talhanation/wiki/assets/10392726/7b2f12d9-793a-491f-ba0a-c91bc3bf9e2c)](https://modrinth.com/mod/villager-workers)
+[**Villager Workers**](https://modrinth.com/mod/villager-workers):  
+Hire Villagers and let them **work for you**!
+
+---
+
+### [![smallships-icon](https://github.com/talhanation/wiki/assets/10392726/1c579ef7-61a9-404a-bd37-99be59930b5b)](https://modrinth.com/mod/small-ships)
 [**Small Ships**](https://modrinth.com/mod/small-ships):  
-Explore the oceans with **sailable ships**!
+Explore the oceans in your **own sailable ships**!
+
+---
+
+### [![siegeweapons-icon](https://github.com/user-attachments/assets/0e78b9e3-0d34-47a4-802e-adf55eec21e3)](https://modrinth.com/mod/siegeweapons)
+[**Siege Weapons**](https://modrinth.com/mod/siegeweapons):  
+Prepare for war. Build your siege weapon. Dominate the battlefield.**!
 
 ---
 
