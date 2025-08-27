@@ -11,7 +11,7 @@ Here is the recommended link: [Villager Recruits](https://modrinth.com/mod/villa
 
 To get contact to the active development join our [discord](https://discord.gg/NG8vuDekTT). 
 
-[![bloomhost](https://github.com/talhanation/wiki/assets/10392726/8b20592f-02cc-42f4-8cda-c2a602ac31a8)](https://billing.bloom.host/aff.php?aff=5)
+[![DatHost](https://github.com/user-attachments/assets/d6ec0353-37bd-4f09-a427-694da9f8c500)](https://dathost.net/minecraft-server-hosting?ref=talhanation)
 
 ## 2. Features
 ### Villager Recruits Mod for Minecraft
