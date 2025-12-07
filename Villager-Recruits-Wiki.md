@@ -106,7 +106,18 @@ A claimed chunk protects the area from unauthorized players. Players who are **n
 - Different factions’ claims must keep a **3-chunk buffer zone**.  
 - Additional chunks can be added by right-clicking an **adjacent** chunk.
 
-This ensures fair territorial borders and prevents rival factions from placing claims directly next to each other.
+### Editing Claims
+
+A claim can be edited by both the **faction owner** and the **claim owner**.  
+Within the claim settings, you can:
+
+- Change the **claim name**  
+- Allow or block **placing blocks**  
+- Allow or block **breaking blocks**  
+- Allow or block **interaction** inside the claim  
+
+You can also assign a **new claim owner**.  
+If the selected owner belongs to a **different faction**, the claim will automatically switch to that faction as well.
 
 ---
 
