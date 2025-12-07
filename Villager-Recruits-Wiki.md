@@ -54,6 +54,48 @@ The following commands can be excecuted using the command screen.
 - "Shields" - Recruits equipped with shields will raise/lower their shields with your command.
 - "Team" - Opens the team menu
 
+## 5. Claim and Siege
+
+### Claiming Chunks
+
+With version **1.14.0**, the Villager Recruits Mod allows factions to **claim chunks**.  
+A claimed chunk protects the area from unauthorized players. Players who are **not** part of the same faction can be restricted from **placing blocks, breaking blocks, or interacting** within the claim. Members of the owning faction are not affected.
+
+#### Key Points
+
+- Only the **faction leader** can claim chunks.  
+- Claiming requires **emeralds**.  
+- The **claim map** shows all claims in range.  
+- A chunk can be claimed via **right-click** on the map.  
+- Different factions’ claims must keep a **3-chunk buffer zone**.  
+- Additional chunks can be added by right-clicking an **adjacent** chunk.
+
+This ensures fair territorial borders and prevents rival factions from placing claims directly next to each other.
+
+---
+
+### Sieges
+
+Factions can **besiege enemy claims** to take over their territory.
+
+#### Requirements to Start a Siege
+
+A siege automatically begins when:
+
+1. The attacking faction has marked the defending faction as **enemy**.  
+2. At least **10 units** of the attacking faction enter the enemy’s claimed chunk.
+
+#### Siege Mechanics
+
+- Both factions receive a notification when the siege starts.  
+- The attackers must keep **10 units** inside the claim for **10 minutes**.  
+- If the number of units drops **below 10**, the siege is immediately **repelled**.  
+- Any faction that also has the defending faction marked as **enemy** will automatically join the attackers.  
+- The **first faction** that joined the attack becomes the new owner of the claim once the siege timer completes.
+
+This system ensures that sieges require teamwork and cannot be initiated or completed by a single player.
+
+
 ## 7. Configuration
 
 ## 8. Check out my other mods:
