@@ -32,7 +32,47 @@ Villager Recruits is an exciting Minecraft modification that allows you to hire 
 - **Mod Compatibility**: Works seamlessly with Smallships-Mod, Epic-Knights-Mod, and Corpse-Mod.
 - **Highly Configurable**: Customize almost every aspect to fit your gameplay style.
 
-## 3. Recruits Inventory
+## 3. Recruiting Villagers
+
+### The Noble Villager
+
+Villager recruiting becomes possible through interaction with the **Noble Villager**.  
+A Noble Villager can spawn in any village with **more than 7 inhabitants**.  
+Each in-game day, there is a random chance that a villager will become “noble” if no Noble Villager is currently nearby.
+
+The Noble Villager is equipped with a **melee weapon** and **shield** to defend himself and his village.  
+He can **recruit nearby villagers** into a chosen profession.
+
+With each level-up, the Noble Villager:
+
+- Increases the **maximum number of trades**
+- Unlocks **additional professions** for recruiting
+
+---
+
+### Wild Recruits
+
+Every village will naturally spawn a number of **wild recruits**.  
+These recruits can be **hired** by the player.
+
+Some recruits may appear in **patrolling groups** of 5–10 units roaming the wilderness.
+
+---
+
+### Recruiting Tables
+
+Since version **1.14.0**, recruiting tables are an optional feature enabled through the mod’s config.  
+When activated, **Recruiting Tables** are added as possible trades for villagers.
+
+There is **no guaranteed chance** that a villager will offer these trades.  
+They can appear in **Level 2** villagers with the following professions:
+
+- **Weaponsmith** → Recruit  
+- **Armorer** → Shieldman  
+- **Fletcher** → Bowman / Crossbowman  
+- **Butcher** → Horseman  
+- **Cartographer** → Nomad  
+
 
 ## 4. Command Screen
 ![](https://imgur.com/KVHX00X)
