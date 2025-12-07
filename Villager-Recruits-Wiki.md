@@ -54,7 +54,43 @@ The following commands can be excecuted using the command screen.
 - "Shields" - Recruits equipped with shields will raise/lower their shields with your command.
 - "Team" - Opens the team menu
 
-## 5. Claim and Siege
+## 5. Group Management
+
+Groups are essential for commanding an army effectively.  
+They can be **edited**, **renamed**, **split**, **merged**, and their **icons** can be changed.
+
+Editing a group affects it **globally**, even for recruits that are not currently loaded in the world.
+
+### Split Group
+
+Splitting a group creates a **new group** based on the original one.  
+Half of the members are moved to the new group — specifically, **every second member** is transferred, even if that recruit is not currently loaded.
+
+### Merge Group
+
+Merging opens a **selection screen** where you choose another group to merge into.  
+All members from the original group will be added to the selected target group, including unloaded recruits.
+
+### Disband
+
+Disbanding a group removes **all recruits** from it.  
+The result is an **empty group** with no assigned
+
+### Assign to Player
+
+This option assigns the group to a **different player**.  
+All units in the group become the property of the selected player.  
+If that player belongs to another faction, the units will automatically **switch faction** as well.  
+The previous owner loses all permissions for this group — globally, including unloaded
+
+### Assign Nearby Recruits
+
+This feature assigns all **loaded recruits within 100 blocks** to the selected group.  
+Their previous group assignment will be overwritten.
+
+
+
+## 6. Claim and Siege
 
 ### Claiming Chunks
 
