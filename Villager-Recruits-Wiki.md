@@ -1,7 +1,8 @@
 Welcome to the Villager Recuits wiki!
 
-This wiki is for the villager recruits mods from talhanation. There are additional information for modpack-developers and content creators. 
+![RecruitsBannerGIF](https://github.com/user-attachments/assets/3ac82e40-c1be-48fc-a80a-2ae088afa8c1)
 
+This wiki is for the villager recruits mods from talhanation. There are additional information for modpack-developers and content creators. 
 ## 1. Contents
 
 ## 2. General Information
