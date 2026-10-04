@@ -6,3 +6,5 @@
 <img width="271" height="136" alt="crafting dockyard" src="https://github.com/user-attachments/assets/865806b2-1657-4b83-8181-febf426180e5" />
 <img width="268" height="140" alt="crafting iron scantlings" src="https://github.com/user-attachments/assets/46b9a401-0120-432d-8b07-362cbdc73094" />
 <img width="270" height="139" alt="crafting copperplating" src="https://github.com/user-attachments/assets/e2bb6a69-98ef-4858-bc18-1b7b45a7f3ef" />
+<img width="265" height="134" alt="crafting finegrain" src="https://github.com/user-attachments/assets/4397b12e-3c0c-432b-8d6e-1f9c1ded5d52" />
+<img width="265" height="134" alt="crafting cotton sails" src="https://github.com/user-attachments/assets/73203a79-99e4-4977-a34b-48cc041b8ea1" />
