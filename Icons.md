@@ -3,4 +3,6 @@
 <img width="256" height="256" alt="workers_logo_small" src="https://github.com/user-attachments/assets/4662d80f-781d-43b3-a8f3-768105aec74b" />
 <img width="1919" height="738" alt="smallships-banner" src="https://github.com/user-attachments/assets/33ad03eb-a38a-435f-a7b1-e6abe03baead" />
 <img width="269" height="136" alt="crafting cannon" src="https://github.com/user-attachments/assets/7ca3b272-ac28-41e3-a510-fba4797ead3b" />
-<img width="271" height="136" alt="dockyard recipe" src="https://github.com/user-attachments/assets/865806b2-1657-4b83-8181-febf426180e5" />
+<img width="271" height="136" alt="crafting dockyard" src="https://github.com/user-attachments/assets/865806b2-1657-4b83-8181-febf426180e5" />
+<img width="268" height="140" alt="crafting iron scantlings" src="https://github.com/user-attachments/assets/46b9a401-0120-432d-8b07-362cbdc73094" />
+<img width="270" height="139" alt="crafting copperplating" src="https://github.com/user-attachments/assets/e2bb6a69-98ef-4858-bc18-1b7b45a7f3ef" />
