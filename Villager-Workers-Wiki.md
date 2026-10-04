@@ -166,6 +166,7 @@ Command your own **Villager Army** into war! Now with **Diplomacy and Factions**
 Hire Villagers and let them **work for you**!
 
 ---
+<img width="460" height="460" alt="smallships_icon" src="https://github.com/user-attachments/assets/7bca0e3e-00f3-428c-8b12-8874d1bb3c80" />
 
 ### [![smallships-icon](https://github.com/talhanation/wiki/assets/10392726/1c579ef7-61a9-404a-bd37-99be59930b5b)](https://modrinth.com/mod/small-ships)
 [**Small Ships**](https://modrinth.com/mod/small-ships):  
