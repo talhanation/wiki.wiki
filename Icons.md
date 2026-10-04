@@ -8,3 +8,7 @@
 <img width="270" height="139" alt="crafting copperplating" src="https://github.com/user-attachments/assets/e2bb6a69-98ef-4858-bc18-1b7b45a7f3ef" />
 <img width="265" height="134" alt="crafting finegrain" src="https://github.com/user-attachments/assets/4397b12e-3c0c-432b-8d6e-1f9c1ded5d52" />
 <img width="265" height="134" alt="crafting cotton sails" src="https://github.com/user-attachments/assets/73203a79-99e4-4977-a34b-48cc041b8ea1" />
+<img width="935" height="839" alt="cog" src="https://github.com/user-attachments/assets/89735037-3252-4755-a3cd-cced7064a3f1" />
+<img width="1016" height="832" alt="caravel" src="https://github.com/user-attachments/assets/e3aa54f1-3ec4-490f-85e3-3c8638dcb2f4" />
+<img width="919" height="895" alt="brigg" src="https://github.com/user-attachments/assets/1bc1ebe0-0d87-4ef4-85bd-9c57ac3c7c74" />
+<img width="961" height="808" alt="galley" src="https://github.com/user-attachments/assets/cc3b4b6f-a14d-4af1-aeb6-aa423ece2ba2" />
