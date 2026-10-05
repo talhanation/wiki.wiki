@@ -12,3 +12,8 @@
 <img width="1016" height="832" alt="caravel" src="https://github.com/user-attachments/assets/e3aa54f1-3ec4-490f-85e3-3c8638dcb2f4" />
 <img width="919" height="895" alt="brigg" src="https://github.com/user-attachments/assets/1bc1ebe0-0d87-4ef4-85bd-9c57ac3c7c74" />
 <img width="961" height="808" alt="galley" src="https://github.com/user-attachments/assets/cc3b4b6f-a14d-4af1-aeb6-aa423ece2ba2" />
+<img width="995" height="832" alt="galleon" src="https://github.com/user-attachments/assets/cc4a3ada-0643-41da-a2f1-c7e8fd78f0ce" />
+<img width="1048" height="813" alt="dhow" src="https://github.com/user-attachments/assets/1f8cfa4f-fc38-4d4f-9bfe-5a9725e6356d" />
+<img width="930" height="824" alt="drakkar" src="https://github.com/user-attachments/assets/c85d3609-900a-47c2-931b-6bcc9a1162d5" />
+
+
