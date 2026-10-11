@@ -25,4 +25,5 @@
 <img width="877" height="660" alt="rowing_boat" src="https://github.com/user-attachments/assets/86ac0008-38fd-4ee6-b7e8-799963facad5" />
 <img width="863" height="786" alt="early_caravel" src="https://github.com/user-attachments/assets/38a5fb1a-732f-447a-9df7-04f759fea702" />
 <img width="1157" height="523" alt="addon_banner" src="https://github.com/user-attachments/assets/a0386a54-39eb-4790-8f9e-c2a95d2b2131" />
+<img width="968" height="791" alt="fishing" src="https://github.com/user-attachments/assets/6ebee9c2-99c1-4953-8093-45f55dca5d5a" />
 
