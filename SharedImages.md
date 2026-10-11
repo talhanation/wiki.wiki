@@ -20,5 +20,9 @@
 <img width="819" height="535" alt="knarr" src="https://github.com/user-attachments/assets/38a3b790-2346-4ead-aaef-a5d90a256903" />
 <img width="932" height="644" alt="longship" src="https://github.com/user-attachments/assets/78f506a2-d2b4-4e75-a2fa-6a66e1888c4a" />
 
-
+<img width="1116" height="747" alt="fishing_boat" src="https://github.com/user-attachments/assets/3686e6e8-a418-47ca-9083-36285455cc4b" />
+<img width="989" height="659" alt="early_cog" src="https://github.com/user-attachments/assets/281f318b-dc8e-4396-afd8-0832b71f87a2" />
+<img width="877" height="660" alt="rowing_boat" src="https://github.com/user-attachments/assets/86ac0008-38fd-4ee6-b7e8-799963facad5" />
+<img width="863" height="786" alt="early_caravel" src="https://github.com/user-attachments/assets/38a5fb1a-732f-447a-9df7-04f759fea702" />
+<img width="1157" height="523" alt="addon_banner" src="https://github.com/user-attachments/assets/a0386a54-39eb-4790-8f9e-c2a95d2b2131" />
 
