@@ -14,7 +14,7 @@
 <img width="961" height="808" alt="galley" src="https://github.com/user-attachments/assets/cc3b4b6f-a14d-4af1-aeb6-aa423ece2ba2" />
 <img width="995" height="832" alt="galleon" src="https://github.com/user-attachments/assets/cc4a3ada-0643-41da-a2f1-c7e8fd78f0ce" />
 <img width="1048" height="813" alt="dhow" src="https://github.com/user-attachments/assets/1f8cfa4f-fc38-4d4f-9bfe-5a9725e6356d" />
-<img width="930" height="824" alt="drakkar" src="https://github.com/user-attachments/assets/c85d3609-900a-47c2-931b-6bcc9a1162d5" />
+<img width="930" height="824" alt="drakkar" src="https://github.com/user-attachments/assets/c85d3609-900a-47c2-931b-6bcc9a1162d5" /
 
 <img width="891" height="577" alt="transport_drakkar" src="https://github.com/user-attachments/assets/87459475-b0f4-4559-a6d6-1f2b2c524e71" />
 <img width="819" height="535" alt="knarr" src="https://github.com/user-attachments/assets/38a3b790-2346-4ead-aaef-a5d90a256903" />
@@ -26,4 +26,7 @@
 <img width="863" height="786" alt="early_caravel" src="https://github.com/user-attachments/assets/38a5fb1a-732f-447a-9df7-04f759fea702" />
 <img width="1157" height="523" alt="addon_banner" src="https://github.com/user-attachments/assets/a0386a54-39eb-4790-8f9e-c2a95d2b2131" />
 <img width="968" height="791" alt="fishing" src="https://github.com/user-attachments/assets/6ebee9c2-99c1-4953-8093-45f55dca5d5a" />
+
+<img width="258" height="258" alt="smallships_addon_logo_small" src="https://github.com/user-attachments/assets/928a0663-12d2-470b-a885-4e82455bd2a8" />
+<img width="258" height="258" alt="smallships_viking_addon_logo_new_small" src="https://github.com/user-attachments/assets/e5303fc1-2b43-45b8-bd28-662b5f560e57" />
 
